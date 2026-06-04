@@ -1,0 +1,93 @@
+navbar {
+padding: 10px;
+grid-area: nav;
+background: #548d6a;
+gap: 10px;
+text-align: center;
+
+
+
+
+}
+.filtros{
+text-align: center;
+font-size: 1.5em;
+grid-area: g;
+padding-bottom: 20px;
+padding-left: 50px;
+}
+.boton-filtros {
+width: 500px;
+height: 35px;
+ 
+}
+
+main {
+grid-area: main;
+padding: 10px;
+background-color: rgba(91, 192, 91, 0.432);
+gap: 20px;
+}
+footer {
+grid-area: footer;
+background: #304739;
+color: white;
+padding: 10px; 
+font-size: 1.5em;
+   text-align: center;
+  padding-top: 10px;
+}
+div {
+display: grid;
+grid-template-columns: auto;
+grid-template-rows: auto;
+grid-template-areas:
+"navbar"
+"main"
+"footer";
+}
+card-img-top{
+    width: 15em;
+    height: 13em;  
+
+}
+.card1{
+    grid-area:  a;
+ 
+}
+.card2{
+    grid-area: b;
+}
+.card3{
+    grid-area: c;
+}
+.card4{
+    grid-area: d;
+} 
+.card5{
+    grid-area: e;
+}
+.card6{
+    grid-area: f;
+}
+@media (min-width: 992px) {
+div{
+    display: grid;
+grid-template-areas:
+"navbar main"
+"navbar main"
+"footer footer";
+grid-template-columns:20rem 1fr ;
+grid-template-rows: 1fr;
+}
+
+
+main{
+    display: grid;
+grid-template-areas:
+"g g g"
+"a b c"
+"d e f" ;
+}
+
+}
